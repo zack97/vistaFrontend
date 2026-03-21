@@ -2,7 +2,6 @@ import React, { useState, useEffect } from 'react';
 import { useNavigate, Link } from 'react-router-dom';
 import { roomsAPI } from '../services/api';
 import RoomCard from '../components/RoomCard';
-import { AdCard } from '../components/AdBanner';
 
 export default function HomePage() {
   const navigate = useNavigate();

@@ -2,7 +2,6 @@ import React, { useState, useEffect, useCallback } from 'react';
 import { useSearchParams } from 'react-router-dom';
 import { roomsAPI } from '../services/api';
 import RoomCard from '../components/RoomCard';
-import { AdBannerTop, AdCard } from '../components/AdBanner';
 
 const TYPES = [
   { value: '', label: 'Tous' },
